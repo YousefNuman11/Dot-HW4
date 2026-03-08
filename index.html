@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CSS-HW1</title>
+
+    <style>
+        button{
+            background-color: white;
+            border: green solid 2px;
+            padding: 10px;
+
+        }
+        button:hover{
+            color: white;
+            background-color: green;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        ul{
+            background-color: yellow;
+            list-style: square;
+        }
+        ul li::marker{
+            color: red;
+        }
+        .container{
+            position: relative;
+        }
+
+        .image{
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 150%;
+            width: 15%;
+            z-index: -1;
+        }
+
+
+        
+
+    </style>
+</head>
+<body>
+
+    <button>This is a link</button>
+
+    <ul>
+        <li>Coffee</li>
+        <li>Tea</li>
+        <li>Coco Cola</li>
+    </ul>
+
+    <div class="container">
+        <img src="pexels-nickcollins-1293120.jpg" class="image"/>
+        <h2>This is a heading </h2>
+        <p>because the image has a z-index of -1, it will be placed behind the text</p>
+    </div>
+</body>
+</html>
